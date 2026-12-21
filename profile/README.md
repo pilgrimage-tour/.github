@@ -10,6 +10,9 @@
 <a href="https://wa.me/918826094899"><img src="https://img.shields.io/badge/WhatsApp-+91%2088260%2094899-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 <a href="tel:+918826094899"><img src="https://img.shields.io/badge/Call-+91%2088260%2094899-0A66C2?style=for-the-badge&logo=phone&logoColor=white" alt="Call"></a>
 
+<a href="https://play.google.com/store/apps/details?id=in.tourism.pilgrimagetour"><img src="https://img.shields.io/badge/Android_App-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
+<a href="https://apps.apple.com/in/app/pilgrimage-tour/id6502516968"><img src="https://img.shields.io/badge/iPhone_App-App_Store-000000?style=for-the-badge&logo=appstore&logoColor=white" alt="Download on the App Store"></a>
+
 <a href="https://www.facebook.com/PilgrimageTourism/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
 <a href="https://www.instagram.com/pilgrimagetourism/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
 <a href="https://www.youtube.com/@pilgrimagetour5136"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
@@ -49,7 +52,7 @@ Pilgrimage Tour India is a New Delhi based pilgrimage tour company. Our founder 
 ## What we build
 
 - **[pilgrimagetour.in](https://www.pilgrimagetour.in/)**: tour packages, day-wise itineraries, hotels, transport and online booking for pilgrims in India and abroad
-- **[iOS app](https://apps.apple.com/in/app/pilgrimage-tour/id6502516968)**: browse and book pilgrimage packages on the phone
+- **Mobile app** on [Android (Google Play)](https://play.google.com/store/apps/details?id=in.tourism.pilgrimagetour) and [iPhone (App Store)](https://apps.apple.com/in/app/pilgrimage-tour/id6502516968): browse pilgrimage packages and book from the phone
 - **AI-ready data**: [llms.txt](https://www.pilgrimagetour.in/llms.txt), [llms-full.txt](https://www.pilgrimagetour.in/llms-full.txt) and an [MCP server](https://www.pilgrimagetour.in/.well-known/mcp.json) so AI assistants can search tours, read tour details and send an enquiry
 
 ## Talk to us
