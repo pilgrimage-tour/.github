@@ -35,6 +35,19 @@ Pilgrimage Tour India is a New Delhi based pilgrimage tour company. Our founder 
 - Our own fleet of vehicles, and a **48-person team** speaking 8 languages: Hindi, English, Telugu, Tamil, Kannada, Gujarati, Bengali and Marathi
 - Head office in New Delhi, with associate offices in Ujjain, Bhubaneswar, Varanasi, Haridwar, Madurai, Hyderabad, Bengaluru, Rajkot and Srinagar
 
+## Trusted & reviewed
+
+| | |
+|---|---|
+| ⭐ Google reviews | ★★★★★ 4.9 rating |
+| ⭐ Trustpilot | [Read our Trustpilot reviews](https://www.trustpilot.com/review/pilgrimagetour.in) |
+| 💬 Guest reviews | [Real traveller reviews, photos and videos](https://www.pilgrimagetour.in/guests-reviews) |
+| 🏆 Award | Best Pilgrimage Tour Providers in India (2018) |
+| 🏛️ Approved by | Gujarat Tourism · J&K Tourism · Manipur Tourism |
+
+<a href="https://www.trustpilot.com/review/pilgrimagetour.in"><img src="https://img.shields.io/badge/Trustpilot-Read_reviews-00B67A?style=for-the-badge&logo=trustpilot&logoColor=white" alt="Trustpilot"></a>
+<a href="https://www.pilgrimagetour.in/guests-reviews"><img src="https://img.shields.io/badge/Google-4.9★_rating-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google 4.9 rating"></a>
+
 ## Where we take you
 
 | Himalayan Yatras | Jyotirlinga & Shakti | Temples & Faith Circuits |
