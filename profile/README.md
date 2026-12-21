@@ -1,41 +1,53 @@
 <div align="center">
 
-<img src="https://github.com/pilgrimage-tour.png" width="150" alt="Pilgrimage Tour India logo">
+<a href="https://www.pilgrimagetour.in/"><img src="https://github.com/pilgrimage-tour.png" width="130" alt="Pilgrimage Tour India logo"></a>
 
-<h1>Pilgrimage Tour India</h1>
+# Pilgrimage Tour India
 
-**Sacred journeys across India, Nepal and Sri Lanka, personally managed since 2006**
+***Sacred journeys across India, Nepal and Sri Lanka · personally managed since 2006***
 
-<a href="https://www.pilgrimagetour.in/"><img src="https://img.shields.io/badge/Website-pilgrimagetour.in-C2185B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-<a href="https://wa.me/918826094899"><img src="https://img.shields.io/badge/WhatsApp-+91%2088260%2094899-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-<a href="tel:+918826094899"><img src="https://img.shields.io/badge/Call-+91%2088260%2094899-0A66C2?style=for-the-badge&logo=phone&logoColor=white" alt="Call"></a>
+⭐ 4.9 Google &nbsp;·&nbsp; ✅ Trustpilot reviewed &nbsp;·&nbsp; 🏆 Best Pilgrimage Tour Provider award &nbsp;·&nbsp; 🏛️ Approved by Gujarat, J&K and Manipur Tourism
 
-<a href="https://play.google.com/store/apps/details?id=in.tourism.pilgrimagetour"><img src="https://img.shields.io/badge/Android_App-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
-<a href="https://apps.apple.com/in/app/pilgrimage-tour/id6502516968"><img src="https://img.shields.io/badge/iPhone_App-App_Store-000000?style=for-the-badge&logo=appstore&logoColor=white" alt="Download on the App Store"></a>
+<a href="https://wa.me/918826094899"><img src="https://img.shields.io/badge/Plan_my_yatra-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+<a href="tel:+918826094899"><img src="https://img.shields.io/badge/Call-+91_88260_94899-C2185B?style=for-the-badge" alt="Call"></a>
+<a href="https://www.pilgrimagetour.in/"><img src="https://img.shields.io/badge/Website-pilgrimagetour.in-6A1B9A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 
-<a href="https://www.facebook.com/PilgrimageTourism/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
-<a href="https://www.instagram.com/pilgrimagetourism/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://www.youtube.com/@pilgrimagetour5136"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
-<a href="https://x.com/PilgrimageTrips"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-<a href="https://www.linkedin.com/in/pilgrimagetourism/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://github.com/login?return_to=%2Fpilgrimage-tour"><img src="https://img.shields.io/github/followers/pilgrimage-tour?label=Follow%20on%20GitHub&style=social&logo=github" alt="Follow on GitHub"></a>
+<sub>📱 <a href="https://play.google.com/store/apps/details?id=in.tourism.pilgrimagetour">Android app</a> · <a href="https://apps.apple.com/in/app/pilgrimage-tour/id6502516968">iPhone app</a> &nbsp;|&nbsp; <a href="https://www.facebook.com/PilgrimageTourism/">Facebook</a> · <a href="https://www.instagram.com/pilgrimagetourism/">Instagram</a> · <a href="https://www.youtube.com/@pilgrimagetour5136">YouTube</a> · <a href="https://x.com/PilgrimageTrips">X</a> · <a href="https://www.linkedin.com/in/pilgrimagetourism/">LinkedIn</a></sub>
 
 </div>
 
 ---
 
-## About us
+## 🛕 Popular yatras
 
-Pilgrimage Tour India is a New Delhi based pilgrimage tour company. Our founder **Manoj Singh** entered pilgrimage travel in **2006**, and the company grew from one idea: pilgrims need one party that takes full responsibility for the journey, from the road and the room to permits and darshan.
+### 🏔️ Char Dham and Himalaya
 
-- **20,000+ pilgrims** served since 2006: families, senior citizens, groups and NRI travellers
-- **20+ sacred routes** across India, Nepal and Sri Lanka
-- Specialists in **Char Dham Yatra, 12 Jyotirlinga, Ayodhya, Varanasi, Puri, Dwarka-Somnath, Amarnath and Adi Kailash**
-- Customised packages for individuals, families, groups and NRIs
-- Our own fleet of vehicles, and a **48-person team** speaking 8 languages: Hindi, English, Telugu, Tamil, Kannada, Gujarati, Bengali and Marathi
-- Head office in New Delhi, with associate offices in Ujjain, Bhubaneswar, Varanasi, Haridwar, Madurai, Hyderabad, Bengaluru, Rajkot and Srinagar
+| Yatra | Duration | Starting price |
+|---|:---:|:---:|
+| **[Exclusive Char Dham Yatra by Helicopter](https://www.pilgrimagetour.in/exclusive-chardham-yatra-by-helicopter)** | 6 Days / 5 Nights | ₹2,20,000 |
+| **[Muktinath Yatra (Nepal)](https://www.pilgrimagetour.in/muktinath-yatra-tour-package)** | 8 Days / 7 Nights | ₹24,900 |
+| **[Pashupatinath Temple Tour (Nepal)](https://www.pilgrimagetour.in/pashupatinath-temple-tour)** | 5 Days / 4 Nights | ₹12,500 |
 
-## Trusted & reviewed
+### 🕉️ Jyotirlinga and India Char Dham
+
+| Yatra | Duration | Starting price |
+|---|:---:|:---:|
+| **[12 Jyotirlinga Darshan](https://www.pilgrimagetour.in/12-jyotirlinga-tour-package)** | 24 Days / 23 Nights | ₹95,000 |
+| **[Badrinath · Puri · Rameshwaram · Dwarka](https://www.pilgrimagetour.in/india-chardham-yatra)** | 15 Days / 14 Nights | ₹76,900 |
+| **[Dwarka Somnath Gir & Diu](https://www.pilgrimagetour.in/somnath-nageshwar-dwarka-tour-package)** | 7 Days / 6 Nights | ₹24,900 |
+| **[Ujjain Mahakaleshwar Omkareshwar](https://www.pilgrimagetour.in/ujjain-mahakaleshwar-omkareshwar-tour-package)** | 3 Days / 2 Nights | ₹6,000 |
+
+### 🪔 Kashi, Ayodhya and Ramayana trail
+
+| Yatra | Duration | Starting price |
+|---|:---:|:---:|
+| **[Prayagraj · Ayodhya · Varanasi · Gaya](https://www.pilgrimagetour.in/allahabad-ayodhya-varanasi-gaya-tour-package)** | 5 Days / 4 Nights | ₹14,000 |
+| **[North India Temple Tour](https://www.pilgrimagetour.in/north-india-temple-tour-package)** | 9 Days / 8 Nights | ₹27,500 |
+| **[Sri Lanka Ramayana Tour](https://www.pilgrimagetour.in/sri-lanka-ramayana-tour)** | 5 Days / 4 Nights | ₹23,500 |
+
+<p align="center"><a href="https://www.pilgrimagetour.in/"><b>See all yatras on pilgrimagetour.in →</b></a></p>
+
+## 🌸 Trusted & reviewed
 
 | | |
 |---|---|
@@ -48,7 +60,18 @@ Pilgrimage Tour India is a New Delhi based pilgrimage tour company. Our founder 
 <a href="https://www.trustpilot.com/review/pilgrimagetour.in"><img src="https://img.shields.io/badge/Trustpilot-Read_reviews-00B67A?style=for-the-badge&logo=trustpilot&logoColor=white" alt="Trustpilot"></a>
 <a href="https://www.pilgrimagetour.in/guests-reviews"><img src="https://img.shields.io/badge/Google-4.9★_rating-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google 4.9 rating"></a>
 
-## Where we take you
+## 🙏 About us
+
+Pilgrimage Tour India is a New Delhi based pilgrimage tour company. Our founder **Manoj Singh** entered pilgrimage travel in **2006**, and the company grew from one idea: pilgrims need one party that takes full responsibility for the journey, from the road and the room to permits and darshan.
+
+- **20,000+ pilgrims** served since 2006: families, senior citizens, groups and NRI travellers
+- **20+ sacred routes** across India, Nepal and Sri Lanka
+- Specialists in **Char Dham Yatra, 12 Jyotirlinga, Ayodhya, Varanasi, Puri, Dwarka-Somnath, Amarnath and Adi Kailash**
+- Customised packages for individuals, families, groups and NRIs
+- Our own fleet of vehicles, and a **48-person team** speaking 8 languages: Hindi, English, Telugu, Tamil, Kannada, Gujarati, Bengali and Marathi
+- Head office in New Delhi, with associate offices in Ujjain, Bhubaneswar, Varanasi, Haridwar, Madurai, Hyderabad, Bengaluru, Rajkot and Srinagar
+
+## 🗺️ More destinations
 
 | Himalayan Yatras | Jyotirlinga & Shakti | Temples & Faith Circuits |
 |---|---|---|
@@ -62,13 +85,13 @@ Pilgrimage Tour India is a New Delhi based pilgrimage tour company. Our founder 
 
 **Also:** [Spiritual tours](https://www.pilgrimagetour.in/spiritual-tours) · [Nepal tour packages](https://www.pilgrimagetour.in/nepal-tour-packages) · [Our own fleet](https://www.pilgrimagetour.in/our-transport) · [How to book](https://www.pilgrimagetour.in/how-to-book) · [Payment options](https://www.pilgrimagetour.in/payment-options/)
 
-## What we build
+## 💻 What we build
 
 - **[pilgrimagetour.in](https://www.pilgrimagetour.in/)**: tour packages, day-wise itineraries, hotels, transport and online booking for pilgrims in India and abroad
 - **Mobile app** on [Android (Google Play)](https://play.google.com/store/apps/details?id=in.tourism.pilgrimagetour) and [iPhone (App Store)](https://apps.apple.com/in/app/pilgrimage-tour/id6502516968): browse pilgrimage packages and book from the phone
 - **AI-ready data**: [llms.txt](https://www.pilgrimagetour.in/llms.txt), [llms-full.txt](https://www.pilgrimagetour.in/llms-full.txt) and an [MCP server](https://www.pilgrimagetour.in/.well-known/mcp.json) so AI assistants can search tours, read tour details and send an enquiry
 
-## Talk to us
+## 📞 Talk to us
 
 | | |
 |---|---|
